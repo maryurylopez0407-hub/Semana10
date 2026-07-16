@@ -1,0 +1,5 @@
+Cómo ciudadano quiero registrar una incidencia para dejar evidencia del caso.
+Cómo coordinador quiero recibir  una alerta cuando se registre un nuevo reporte para revisarlo rápidamente.
+Cómo miembro del equipo quiero consultar los reportes para hacer seguimiento a los casos.
+Cómo ciudadano quiero consultar el estado de mi reporte para saber si ya fué atendido.
+Cómo administrador quiero actualizar el estado de las incidencias para mantener informada a la comunidad.

@@ -1,0 +1,13 @@
+¿Qué 2 tareas del backlog harías primero?
+R/= 1. Registrar una incidencia.
+    2. Recibir una alerta cuando se registre un nuevo reporte.
+    
+¿Por qué son las más importantes?
+R/= Porque primero se necesita registrar las incidencias para que exista información
+y luego avisar al coordinador para que pueda revisarlas y darles seguimiento.
+
+¿Qué significa para ti que una tarea esté “terminada”?
+ R/= Una tarea está terminada cuando:
+1. Funciona correctamente.
+2. Fué aprobada y no presenta errores.
+3. Quedó registrada en Git.
